@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Right Click → Outlook Email",
+  "version": "1.0",
+  "description": "Send selected text as subject with predefined email body in Outlook desktop",
+  "permissions": ["contextMenus"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
